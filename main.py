@@ -27,6 +27,5 @@ def sum_of_squares(numbers):
     # This sum_of_squares function has been simplified.
     return sum(n * n for n in numbers)
 
-
 if __name__ == "__main__":
     print(bubble_sort([64, 34, 25, 12, 22, 11, 90]))
